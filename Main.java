@@ -1,11 +1,21 @@
-package conta;
+package alunos;
 
 public class Main {
     public static void main(String[] args) {
-        ContaBancaria p1 = new ContaBancaria("Garibas", 1299.0);
+        // Instanciando o primeiro aluno
+        aluno aluno1 = new aluno("Garibas", 20, 8.5);
+        
+        // Instanciando o segundo aluno
+        aluno aluno2 = new aluno("Maria", 19, 5.5);
 
-        p1.deposito(100.0);
-        p1.saque(10.0);
-        p1.mostrarSaldo();
+        // Operações para o primeiro aluno
+        System.out.println("=== ALUNO 1 ===");
+        aluno1.exibirInformacoes();
+        aluno1.verificarAprovacao();
+
+        System.out.println("\n=== ALUNO 2 ===");
+        // Operações para o segundo aluno
+        aluno2.exibirInformacoes();
+        aluno2.verificarAprovacao();
     }
 }
